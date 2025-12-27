@@ -1,0 +1,15 @@
+.notfoundLink {
+  display: flex;
+  margin-top: 100px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: red;
+  font-weight: 600;
+  font-size: 28px;
+}
+.notfoundLink:hover {
+    text-transform: uppercase;
+    text-decoration: dashed;
+  }

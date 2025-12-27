@@ -1,0 +1,52 @@
+.moviesCard {
+display: flex;
+}
+
+.moviesInfo {
+  display: flex;
+  flex-direction: column;
+  margin-left: 25px;
+}
+
+.listLinks {
+  list-style: none;
+}
+
+.linksMoviesDetail {
+  display: block;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: blue;
+  font-weight: 500;
+}
+
+.linksMoviesDetail:hover {
+  text-transform: uppercase;
+  text-decoration: dashed;
+}
+
+.active {
+  color: red;
+}
+
+.textMoviesDet {
+margin: 0;
+margin-bottom: 10px;
+opacity: 0.95;
+}
+
+.moviesTitle {
+margin-top: 10px;
+margin-bottom: 10px;
+}
+
+.subtitleMovies {
+margin-top: 10px;
+margin-bottom: 10px; 
+}
+
+.lableBox {
+width: 960px;
+border-bottom: 2px solid tomato;
+margin-bottom: 10px;
+}

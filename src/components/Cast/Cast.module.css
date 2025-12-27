@@ -1,0 +1,21 @@
+.castWrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 200px);
+  gap: 16px;
+}
+
+.castProfile {
+display: block;
+text-align: center;
+background-color: white;
+opacity: 0.95;
+}
+
+.castProfilePhoto {
+margin-left: auto;
+margin-right: auto;
+}
+
+.castText {
+  color: black;
+}

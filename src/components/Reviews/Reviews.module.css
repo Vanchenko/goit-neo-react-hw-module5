@@ -1,0 +1,15 @@
+.textReviewsList {
+background-color: white;
+opacity: 0.95;
+list-style: none;
+}
+
+.titleReviews {
+    font-size: 18px;
+    color: black;
+}
+
+.textReviews {
+    font-size: 14px;
+    color: black;
+}

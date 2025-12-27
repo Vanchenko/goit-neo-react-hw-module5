@@ -1,0 +1,28 @@
+.wrapper {
+  display: block;
+  margin-top: 20px;
+}
+
+.linkWrapper {
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  color: blue;
+}
+
+.linkWrapper:hover {
+  border-bottom: 2px solid blue;
+}
+
+.moviesTitle {
+  padding: 4px;
+  margin-top: 8px;
+  margin-bottom: 0;
+  color: black;
+  font-size: 16px;
+}
+.moviesTitle:hover {
+  color: blue;
+  text-transform: uppercase;
+}
+
